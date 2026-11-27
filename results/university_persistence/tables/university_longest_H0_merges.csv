@@ -1,0 +1,415 @@
+UnitID,institution_name,point_metric,merge_rank,field_1,field_2,merge_distance
+100751,"University of Alabama, Tuscaloosa",euclidean,1,Culinary Arts,Dance,12.966866583019947
+100751,"University of Alabama, Tuscaloosa",euclidean,2,Dance,English Literature,10.468617302763217
+100751,"University of Alabama, Tuscaloosa",euclidean,3,Architecture,Geography,7.881002391412189
+100751,"University of Alabama, Tuscaloosa",angular,1,Accounting,Marketing,0.4234033421162816
+100751,"University of Alabama, Tuscaloosa",angular,2,Basic Computer Skills,Economics,0.3739834906859936
+100751,"University of Alabama, Tuscaloosa",angular,3,Architecture,Geography,0.33062441878402465
+110334,Cabrillo College,euclidean,1,Engineering,Public Safety,15.35548538441436
+110334,Cabrillo College,euclidean,2,Accounting,Media / Communications,8.937857185141738
+110334,Cabrillo College,euclidean,3,Film and Photography,Music,8.375020707124355
+110334,Cabrillo College,angular,1,Anthropology,Philosophy,0.36086159591909367
+110334,Cabrillo College,angular,2,Basic Computer Skills,Chemistry,0.3410441397738974
+110334,Cabrillo College,angular,3,Earth Sciences,Medicine,0.32738035327005255
+113333,De Anza College,euclidean,1,Chemistry,Mechanic / Repair Tech,10.416681859179624
+113333,De Anza College,euclidean,2,Health Technician,Medicine,8.772513421336898
+113333,De Anza College,euclidean,3,Fitness and Leisure,Theatre Arts,8.760852893451498
+113333,De Anza College,angular,1,Criminal Justice,Law,0.3409898912284888
+113333,De Anza College,angular,2,Engineering,Physics,0.33557131714943633
+113333,De Anza College,angular,3,Economics,Engineering,0.3084702783432586
+114716,Foothill College,euclidean,1,Architecture,Fine Arts,11.625383550849152
+114716,Foothill College,euclidean,2,Dance,Fitness and Leisure,6.455186396946301
+114716,Foothill College,euclidean,3,Marketing,Media / Communications,6.333765468863006
+114716,Foothill College,angular,1,Computer Science,History,0.30849478366622574
+114716,Foothill College,angular,2,Chemistry,Music,0.30827875874857336
+114716,Foothill College,angular,3,Computer Science,Political Science,0.3040500038128538
+114789,Fresno City College,euclidean,1,Agriculture,Culinary Arts,9.770356507992156
+114789,Fresno City College,euclidean,2,Agriculture,Dance,8.607632620003272
+114789,Fresno City College,euclidean,3,Mechanic / Repair Tech,Public Safety,7.101686223545492
+114789,Fresno City College,angular,1,Accounting,Library Science,0.3566176865761379
+114789,Fresno City College,angular,2,Agriculture,Dance,0.302255639457118
+114789,Fresno City College,angular,3,Agriculture,Public Safety,0.3011534322535142
+114859,Fullerton College,euclidean,1,Architecture,Chemistry,9.110850951689843
+114859,Fullerton College,euclidean,2,Dance,Theatre Arts,7.413223349285128
+114859,Fullerton College,euclidean,3,Architecture,Mechanic / Repair Tech,7.396533980461353
+114859,Fullerton College,angular,1,Architecture,Chemistry,0.2928556523492463
+114859,Fullerton College,angular,2,Architecture,Mechanic / Repair Tech,0.22541293535324275
+114859,Fullerton College,angular,3,Dance,Fitness and Leisure,0.22054282075050144
+115393,Hartnell College,euclidean,1,Architecture,Mechanic / Repair Tech,8.898074929048775
+115393,Hartnell College,euclidean,2,Health Technician,Nursing,7.571093502669157
+115393,Hartnell College,euclidean,3,Engineering,Geography,4.505351870143386
+115393,Hartnell College,angular,1,Architecture,Engineering,0.20736890859646764
+115393,Hartnell College,angular,2,Music,Theatre Arts,0.2027577198843251
+115393,Hartnell College,angular,3,Agriculture,Mechanic / Repair Tech,0.19588304537678083
+115861,Imperial Valley College,euclidean,1,Health Technician,Public Safety,12.587468610316426
+115861,Imperial Valley College,euclidean,2,Health Technician,Mechanic / Repair Tech,12.10308091360775
+115861,Imperial Valley College,euclidean,3,Health Technician,Nursing,11.476018681411302
+115861,Imperial Valley College,angular,1,Biology,Health Technician,0.32972309577483283
+115861,Imperial Valley College,angular,2,Criminal Justice,Economics,0.32135857717607574
+115861,Imperial Valley College,angular,3,Fitness and Leisure,Music,0.29181677162467473
+118718,Merced College,euclidean,1,Mechanic / Repair Tech,Public Safety,15.892749088734014
+118718,Merced College,euclidean,2,Architecture,Public Safety,15.170724108664347
+118718,Merced College,euclidean,3,Architecture,Chemistry,14.028611841560778
+118718,Merced College,angular,1,Criminal Justice,Nursing,0.33443193900151197
+118718,Merced College,angular,2,Architecture,Chemistry,0.29828273120030274
+118718,Merced College,angular,3,Film and Photography,Fine Arts,0.29827471578449216
+118976,Modesto Junior College,euclidean,1,Geography,Mechanic / Repair Tech,8.309364376265055
+118976,Modesto Junior College,euclidean,2,Geography,Public Safety,7.669557872070054
+118976,Modesto Junior College,euclidean,3,Health Technician,Spanish,5.987615289094445
+118976,Modesto Junior College,angular,1,Criminal Justice,Medicine,0.22340721872236713
+118976,Modesto Junior College,angular,2,Mathematics,Spanish,0.20918981581159665
+118976,Modesto Junior College,angular,3,Geography,Mechanic / Repair Tech,0.15917260747760476
+119067,Monterey Peninsula College,euclidean,1,Culinary Arts,Dance,10.775214687559918
+119067,Monterey Peninsula College,euclidean,2,Education,Social Work,7.360675679583892
+119067,Monterey Peninsula College,euclidean,3,Music,Theatre Arts,7.303002408873601
+119067,Monterey Peninsula College,angular,1,Biology,Nutrition,0.3520531392740541
+119067,Monterey Peninsula College,angular,2,Anthropology,Physics,0.3392799807123084
+119067,Monterey Peninsula College,angular,3,Chemistry,Geography,0.32155683684606234
+119137,Moorpark College,euclidean,1,Dance,Journalism,7.7631906090049885
+119137,Moorpark College,euclidean,2,Biology,Nursing,5.937730973700997
+119137,Moorpark College,euclidean,3,Medicine,Nursing,5.027613198537207
+119137,Moorpark College,angular,1,Biology,Medicine,0.22662835621776944
+119137,Moorpark College,angular,2,Nutrition,Philosophy,0.20389956756308036
+119137,Moorpark College,angular,3,Business,Earth Sciences,0.18547387852864597
+119216,Mt. San Jacinto College,euclidean,1,Music,Public Safety,11.554742044347808
+119216,Mt. San Jacinto College,euclidean,2,Mechanic / Repair Tech,Public Safety,11.456122231780638
+119216,Mt. San Jacinto College,euclidean,3,Dance,Fitness and Leisure,10.48302616230253
+119216,Mt. San Jacinto College,angular,1,Basic Skills,Mathematics,0.34802346565060305
+119216,Mt. San Jacinto College,angular,2,Biology,Sociology,0.31451529510397264
+119216,Mt. San Jacinto College,angular,3,Health Technician,Public Safety,0.31068384629991863
+121619,Santa Ana College,euclidean,1,Dance,Fitness and Leisure,9.120729907952079
+121619,Santa Ana College,euclidean,2,Culinary Arts,Sign Language,7.82571738456095
+121619,Santa Ana College,euclidean,3,Health Technician,Nursing,7.770247135421026
+121619,Santa Ana College,angular,1,Culinary Arts,Theatre Arts,0.3675779205666518
+121619,Santa Ana College,angular,2,Health Technician,Nursing,0.2859258847840189
+121619,Santa Ana College,angular,3,Dance,Fitness and Leisure,0.26921293100709187
+121707,College of the Redwoods,euclidean,1,Fitness and Leisure,Nursing,6.962191565021666
+121707,College of the Redwoods,euclidean,2,Dentistry,Nursing,6.103104201101404
+121707,College of the Redwoods,euclidean,3,Economics,Psychology,5.383367607518022
+121707,College of the Redwoods,angular,1,Education,Fitness and Leisure,0.3252872376898612
+121707,College of the Redwoods,angular,2,Economics,Psychology,0.32331260039016907
+121707,College of the Redwoods,angular,3,Fitness and Leisure,Nursing,0.3098370588514454
+122320,San Diego Community College District,euclidean,1,Culinary Arts,Veterinary Medicine,10.974774816002553
+122320,San Diego Community College District,euclidean,2,Public Safety,Veterinary Medicine,9.51402562626724
+122320,San Diego Community College District,euclidean,3,Marketing,Sociology,8.966919970717266
+122320,San Diego Community College District,angular,1,Law,Social Work,0.3923931207227342
+122320,San Diego Community College District,angular,2,Education,Social Work,0.31836429412370953
+122320,San Diego Community College District,angular,3,Marketing,Sociology,0.30152539192858807
+122409,San Diego State University,euclidean,1,Dance,French,9.892832853152404
+122409,San Diego State University,euclidean,2,Accounting,Nutrition,6.141618208672043
+122409,San Diego State University,euclidean,3,Business,Marketing,5.7096949880637355
+122409,San Diego State University,angular,1,Marketing,Media / Communications,0.3502619878956345
+122409,San Diego State University,angular,2,Dance,Fitness and Leisure,0.3138053738942293
+122409,San Diego State University,angular,3,Dance,French,0.30830126678522185
+122782,San Mateo County Community College District,euclidean,1,Dance,Fitness and Leisure,9.112023309858419
+122782,San Mateo County Community College District,euclidean,2,Health Technician,Mechanic / Repair Tech,7.7070635266676915
+122782,San Mateo County Community College District,euclidean,3,Biology,Law,6.693136375004458
+122782,San Mateo County Community College District,angular,1,Cosmetology,Dance,0.34997922780523033
+122782,San Mateo County Community College District,angular,2,Dentistry,Nursing,0.316069543418308
+122782,San Mateo County Community College District,angular,3,Basic Computer Skills,English Literature,0.2638831889079249
+122889,Santa Barbara City College,euclidean,1,Culinary Arts,History,10.671007619530911
+122889,Santa Barbara City College,euclidean,2,Mechanic / Repair Tech,Public Safety,9.084276600703749
+122889,Santa Barbara City College,euclidean,3,Architecture,Public Safety,8.348887628243752
+122889,Santa Barbara City College,angular,1,Culinary Arts,Dance,0.37911029172122024
+122889,Santa Barbara City College,angular,2,Chemistry,Mechanic / Repair Tech,0.34627164715909253
+122889,Santa Barbara City College,angular,3,Political Science,Sign Language,0.3127479459628018
+123013,Santa Rosa Junior College,euclidean,1,Culinary Arts,Mechanic / Repair Tech,11.617621383660069
+123013,Santa Rosa Junior College,euclidean,2,Mechanic / Repair Tech,Public Safety,10.052213268982703
+123013,Santa Rosa Junior College,euclidean,3,Law,Political Science,8.121757627196446
+123013,Santa Rosa Junior College,angular,1,Accounting,Political Science,0.2697979033544196
+123013,Santa Rosa Junior College,angular,2,Law,Political Science,0.2623360534159685
+123013,Santa Rosa Junior College,angular,3,Political Science,Social Work,0.20912645617086986
+123341,Sierra College,euclidean,1,Health Technician,Public Safety,13.180452094274104
+123341,Sierra College,euclidean,2,Mechanic / Repair Tech,Public Safety,12.291708170085158
+123341,Sierra College,euclidean,3,Biology,Nursing,9.8753282039069
+123341,Sierra College,angular,1,Dance,Music,0.33731604276869054
+123341,Sierra College,angular,2,Education,Fine Arts,0.31582896355903545
+123341,Sierra College,angular,3,Agriculture,Geography,0.2733534824241642
+123484,College of the Siskiyous,euclidean,1,Criminal Justice,Health Technician,13.263694477951432
+123484,College of the Siskiyous,euclidean,2,Health Technician,Public Safety,10.202948679846559
+123484,College of the Siskiyous,euclidean,3,German,Nursing,8.760110815395201
+123484,College of the Siskiyous,angular,1,Film and Photography,Music,0.3583727617304236
+123484,College of the Siskiyous,angular,2,Agriculture,Basic Computer Skills,0.33366154584907837
+123484,College of the Siskiyous,angular,3,Health Technician,Nursing,0.32886144389279987
+123527,San Bernardino Valley College,euclidean,1,Dance,Music,10.876968630181416
+123527,San Bernardino Valley College,euclidean,2,Fitness and Leisure,Nursing,5.691636720214513
+123527,San Bernardino Valley College,euclidean,3,Fitness and Leisure,Music,4.049216951760458
+123527,San Bernardino Valley College,angular,1,Biology,Criminal Justice,0.32607913439235975
+123527,San Bernardino Valley College,angular,2,Biology,Physics,0.3009493572130504
+123527,San Bernardino Valley College,angular,3,Dance,Mathematics,0.28963467967945966
+123961,University of Southern California,euclidean,1,Dance,Fitness and Leisure,14.283705389777783
+123961,University of Southern California,euclidean,2,Earth Sciences,Linguistics,9.259197496874583
+123961,University of Southern California,euclidean,3,Health Technician,Medicine,7.537419961836902
+123961,University of Southern California,angular,1,Dance,Music,0.36321459139394247
+123961,University of Southern California,angular,2,Fitness and Leisure,Social Work,0.33808197718970756
+123961,University of Southern California,angular,3,Health Technician,Medicine,0.3189691601932247
+125028,Ventura County Community College District,euclidean,1,Dance,Theatre Arts,7.86252295599198
+125028,Ventura County Community College District,euclidean,2,Architecture,Mechanic / Repair Tech,7.671382179694264
+125028,Ventura County Community College District,euclidean,3,Fitness and Leisure,Nursing,7.440259008121862
+125028,Ventura County Community College District,angular,1,Fitness and Leisure,Nursing,0.2546657553922883
+125028,Ventura County Community College District,angular,2,Engineering,Mechanic / Repair Tech,0.23303090006073857
+125028,Ventura County Community College District,angular,3,Music,Theatre Arts,0.20733914011319993
+125471,West Los Angeles College,euclidean,1,Dance,Fitness and Leisure,10.743267442818961
+125471,West Los Angeles College,euclidean,2,Architecture,Mechanic / Repair Tech,10.18382172345141
+125471,West Los Angeles College,euclidean,3,Architecture,Chemistry,8.698115471600369
+125471,West Los Angeles College,angular,1,Fitness and Leisure,Spanish,0.3303741982481277
+125471,West Los Angeles College,angular,2,Education,Nursing,0.31100675286670276
+125471,West Los Angeles College,angular,3,Mechanic / Repair Tech,Media / Communications,0.303614108537912
+133951,Florida International University,euclidean,1,Business,Nursing,5.339068071788015
+133951,Florida International University,euclidean,2,Accounting,Anthropology,4.672101609549543
+133951,Florida International University,euclidean,3,Marketing,Social Work,4.274221784407653
+133951,Florida International University,angular,1,Fitness and Leisure,Music,0.327476401293223
+133951,Florida International University,angular,2,Geography,History,0.308401876809401
+133951,Florida International University,angular,3,Anthropology,Spanish,0.2755760790551667
+134130,University of Florida,euclidean,1,Health Technician,Public Safety,14.154177259255905
+134130,University of Florida,euclidean,2,Dance,Japanese,11.441481090433332
+134130,University of Florida,euclidean,3,Health Technician,Medicine,6.906083856991021
+134130,University of Florida,angular,1,Health Technician,Public Safety,0.4043470553939666
+134130,University of Florida,angular,2,Dance,Music,0.38570391589194153
+134130,University of Florida,angular,3,Marketing,Sociology,0.3282155745634673
+136215,Nova Southeastern University,euclidean,1,Chemistry,Physics,8.976437804122671
+136215,Nova Southeastern University,euclidean,2,Accounting,Architecture,8.124133775686262
+136215,Nova Southeastern University,euclidean,3,Dance,Health Technician,8.048558061475193
+136215,Nova Southeastern University,angular,1,Architecture,Physics,0.388881923903945
+136215,Nova Southeastern University,angular,2,Business,Social Work,0.359760732874416
+136215,Nova Southeastern University,angular,3,Architecture,Education,0.3247187971088179
+142443,North Idaho College,euclidean,1,Architecture,Spanish,11.0455186191503
+142443,North Idaho College,euclidean,2,Dentistry,Spanish,8.788747978819785
+142443,North Idaho College,euclidean,3,Dance,Fitness and Leisure,7.971775476840184
+142443,North Idaho College,angular,1,Criminal Justice,Law,0.34629816858698365
+142443,North Idaho College,angular,2,Dance,Nursing,0.3449858384007016
+142443,North Idaho College,angular,3,Dance,Fitness and Leisure,0.33722406999188775
+157951,Western Kentucky University,euclidean,1,Agriculture,Dance,9.797917036717262
+157951,Western Kentucky University,euclidean,2,Atmospheric Sciences,Social Work,8.816896406444371
+157951,Western Kentucky University,euclidean,3,Chemistry,Classics,6.26772636433873
+157951,Western Kentucky University,angular,1,Dance,Military Science,0.3884311131941715
+157951,Western Kentucky University,angular,2,Media / Communications,Nutrition,0.38540902926881726
+157951,Western Kentucky University,angular,3,Classics,Health Technician,0.33537714182404577
+163204,University of Maryland University College,euclidean,1,Law,Military Science,7.244538919034809
+163204,University of Maryland University College,euclidean,2,Accounting,Marketing,7.071588656661004
+163204,University of Maryland University College,euclidean,3,Biology,Criminal Justice,6.327349608286135
+163204,University of Maryland University College,angular,1,Criminal Justice,Earth Sciences,0.3672597406143978
+163204,University of Maryland University College,angular,2,Spanish,Theatre Arts,0.3630972667959476
+163204,University of Maryland University College,angular,3,Biology,Criminal Justice,0.33454740346962625
+170657,Lansing Community College,euclidean,1,Architecture,Public Safety,19.670056288704576
+170657,Lansing Community College,euclidean,2,Dance,Theatre Arts,11.5235273813943
+170657,Lansing Community College,euclidean,3,Nursing,Transportation,10.037596722023594
+170657,Lansing Community College,angular,1,Nursing,Transportation,0.3712631148803242
+170657,Lansing Community College,angular,2,Accounting,Media / Communications,0.32266447295733475
+170657,Lansing Community College,angular,3,Economics,Marketing,0.28426796732156606
+174738,Rochester Community and Technical College,euclidean,1,Accounting,Marketing,9.245985289492468
+174738,Rochester Community and Technical College,euclidean,2,Fitness and Leisure,Mechanic / Repair Tech,7.180512757227036
+174738,Rochester Community and Technical College,euclidean,3,Chemistry,Engineering,6.936521655112404
+174738,Rochester Community and Technical College,angular,1,English Literature,Fine Arts,0.36133918848061136
+174738,Rochester Community and Technical College,angular,2,Fitness and Leisure,Mechanic / Repair Tech,0.31965819100613074
+174738,Rochester Community and Technical College,angular,3,Biology,Chemistry,0.3195932567622528
+177065,Columbia College,euclidean,1,Basic Skills,Nursing,10.723094107978174
+177065,Columbia College,euclidean,2,Accounting,Marketing,8.204447143956429
+177065,Columbia College,euclidean,3,Accounting,Japanese,6.910334400175196
+177065,Columbia College,angular,1,Criminal Justice,Nursing,0.4073169550372656
+177065,Columbia College,angular,2,Music,Political Science,0.32460486627522966
+177065,Columbia College,angular,3,Fitness and Leisure,Psychology,0.28768613245578856
+178721,Park University,euclidean,1,Public Safety,Spanish,13.151060863851969
+178721,Park University,euclidean,2,Architecture,Spanish,8.734856768231582
+178721,Park University,euclidean,3,Accounting,Marketing,6.568820363507064
+178721,Park University,angular,1,History,Theatre Arts,0.3352303709340475
+178721,Park University,angular,2,Architecture,Spanish,0.3199641085316938
+178721,Park University,angular,3,Public Safety,Spanish,0.29096209813673346
+196680,Excelsior College,euclidean,1,Law,Social Work,8.165970984728501
+196680,Excelsior College,euclidean,2,Fine Arts,Mathematics,7.993000348862804
+196680,Excelsior College,euclidean,3,Business,Marketing,5.4776374677218636
+196680,Excelsior College,angular,1,Nursing,Nutrition,0.3970641314255175
+196680,Excelsior College,angular,2,Fine Arts,Mathematics,0.34288371924243105
+196680,Excelsior College,angular,3,Accounting,Military Science,0.30677182140852866
+199494,Rowan-Cabarrus Community College,euclidean,1,Basic Computer Skills,Marketing,8.118484942502846
+199494,Rowan-Cabarrus Community College,euclidean,2,Dentistry,Health Technician,7.102080730508718
+199494,Rowan-Cabarrus Community College,euclidean,3,Health Technician,Nursing,6.601255741307515
+199494,Rowan-Cabarrus Community College,angular,1,Mechanic / Repair Tech,Theatre Arts,0.35558190190068073
+199494,Rowan-Cabarrus Community College,angular,2,Education,Psychology,0.34616680392519195
+199494,Rowan-Cabarrus Community College,angular,3,Basic Computer Skills,Marketing,0.33611739251280975
+199731,Southwestern Community College,euclidean,1,Architecture,Culinary Arts,14.529418669715294
+199731,Southwestern Community College,euclidean,2,Architecture,Chemistry,10.772199336188036
+199731,Southwestern Community College,euclidean,3,Dance,Fitness and Leisure,10.080625403684538
+199731,Southwestern Community College,angular,1,Criminal Justice,Engineering,0.33995531941681734
+199731,Southwestern Community College,angular,2,Computer Science,Fine Arts,0.3343493640158002
+199731,Southwestern Community College,angular,3,Business,Music,0.32299922988346624
+201973,Clark State Community College,euclidean,1,Mechanic / Repair Tech,Public Safety,17.91372657199407
+201973,Clark State Community College,euclidean,2,Health Technician,Transportation,5.624376943735824
+201973,Clark State Community College,euclidean,3,Chemistry,Engineering,5.241293648026539
+201973,Clark State Community College,angular,1,Education,Fine Arts,0.23584064899205773
+201973,Clark State Community College,angular,2,Earth Sciences,Engineering,0.19551869393506632
+201973,Clark State Community College,angular,3,Music,Psychology,0.16152423065782698
+222567,Alvin Community College,euclidean,1,Chemistry,Culinary Arts,9.815705232665326
+222567,Alvin Community College,euclidean,2,Architecture,Chemistry,8.387995383850775
+222567,Alvin Community College,euclidean,3,Health Technician,Nursing,7.900522497135792
+222567,Alvin Community College,angular,1,Culinary Arts,Music,0.3639846204108114
+222567,Alvin Community College,angular,2,Architecture,Chemistry,0.30789359458024496
+222567,Alvin Community College,angular,3,Chemistry,Culinary Arts,0.2920873645308141
+222576,Amarillo College,euclidean,1,Chemistry,Transportation,11.347545406168553
+222576,Amarillo College,euclidean,2,Criminal Justice,Health Technician,7.700228111568065
+222576,Amarillo College,euclidean,3,Marketing,Philosophy,7.328048805441143
+222576,Amarillo College,angular,1,Anthropology,Fine Arts,0.3414379489509444
+222576,Amarillo College,angular,2,Education,Fitness and Leisure,0.3405827149905186
+222576,Amarillo College,angular,3,Basic Computer Skills,Economics,0.3109892813343724
+222831,Angelo State University,euclidean,1,Astronomy,Chemistry,6.851276557863168
+222831,Angelo State University,euclidean,2,Education,Medicine,6.847732933581778
+222831,Angelo State University,euclidean,3,Nursing,Social Work,6.39094405339321
+222831,Angelo State University,angular,1,Chemistry,Nursing,0.3685870277176696
+222831,Angelo State University,angular,2,Fine Arts,Theatre Arts,0.3109434472270637
+222831,Angelo State University,angular,3,Medicine,Nursing,0.2906769497509735
+223427,Blinn College,euclidean,1,Architecture,Chemistry,7.381111999061393
+223427,Blinn College,euclidean,2,Accounting,Media / Communications,7.112645059222548
+223427,Blinn College,euclidean,3,Basic Computer Skills,Fine Arts,6.499900475790804
+223427,Blinn College,angular,1,Basic Skills,German,0.3453482744493102
+223427,Blinn College,angular,2,Education,Political Science,0.3300529147767094
+223427,Blinn College,angular,3,Architecture,Fine Arts,0.32004670992622153
+224253,Dallas County Community College District,euclidean,1,Architecture,Culinary Arts,13.944563740529013
+224253,Dallas County Community College District,euclidean,2,Architecture,Public Safety,13.357790055467516
+224253,Dallas County Community College District,euclidean,3,Dance,Education,10.858677300045613
+224253,Dallas County Community College District,angular,1,Fine Arts,Media / Communications,0.3586847558907051
+224253,Dallas County Community College District,angular,2,Dance,Education,0.32159459873866725
+224253,Dallas County Community College District,angular,3,Criminal Justice,Nursing,0.3144930924157504
+224554,Texas A&M University–Commerce,euclidean,1,Basic Skills,Marketing,7.611392477240335
+224554,Texas A&M University–Commerce,euclidean,2,Accounting,Law,7.3554406392368845
+224554,Texas A&M University–Commerce,euclidean,3,Education,Social Work,5.337265512565881
+224554,Texas A&M University–Commerce,angular,1,Fine Arts,Media / Communications,0.29060252468619685
+224554,Texas A&M University–Commerce,angular,2,Basic Skills,Marketing,0.27093148330159883
+224554,Texas A&M University–Commerce,angular,3,Accounting,Marketing,0.2661153265333544
+224642,El Paso Community College,euclidean,1,Chemistry,Public Safety,18.799334030511822
+224642,El Paso Community College,euclidean,2,Nursing,Sign Language,8.089565896597248
+224642,El Paso Community College,euclidean,3,Culinary Arts,Mechanic / Repair Tech,8.022356545263998
+224642,El Paso Community College,angular,1,Biology,Health Technician,0.4121376254238699
+224642,El Paso Community College,angular,2,Culinary Arts,Dance,0.320690390099166
+224642,El Paso Community College,angular,3,Chemistry,Physics,0.30102671096260925
+225423,Houston Community College System,euclidean,1,Dance,Theatre Arts,12.297820226137876
+225423,Houston Community College System,euclidean,2,Chemistry,Mechanic / Repair Tech,12.135408971928786
+225423,Houston Community College System,euclidean,3,Culinary Arts,Nutrition,11.56168740408467
+225423,Houston Community College System,angular,1,Dance,Theatre Arts,0.3551581571477935
+225423,Houston Community College System,angular,2,History,Music,0.2861327896271852
+225423,Houston Community College System,angular,3,Cosmetology,Philosophy,0.27767400184817687
+225520,Howard College,euclidean,1,Chemistry,Computer Science,20.61999730171176
+225520,Howard College,euclidean,2,Computer Science,Dance,16.666499384839092
+225520,Howard College,euclidean,3,English Literature,Fine Arts,7.8506239851935
+225520,Howard College,angular,1,Cosmetology,Music,0.3732976100117904
+225520,Howard College,angular,2,Fine Arts,Medicine,0.36079607806916275
+225520,Howard College,angular,3,Chemistry,Dance,0.34026002783847814
+226152,Texas A&M International University,euclidean,1,Fitness and Leisure,Music,9.736630846096785
+226152,Texas A&M International University,euclidean,2,Dance,Fitness and Leisure,9.39672186639987
+226152,Texas A&M International University,euclidean,3,Chemistry,Economics,7.101904209430566
+226152,Texas A&M International University,angular,1,Biology,Chemistry,0.48074750317234016
+226152,Texas A&M International University,angular,2,Fitness and Leisure,Music,0.395010674139859
+226152,Texas A&M International University,angular,3,Fine Arts,Marketing,0.34161952360454245
+226578,McLennan Community College,euclidean,1,Dance,History,11.112953555531343
+226578,McLennan Community College,euclidean,2,Chemistry,Public Safety,8.253363878326532
+226578,McLennan Community College,euclidean,3,Chemistry,Engineering,7.311657385912343
+226578,McLennan Community College,angular,1,Mechanic / Repair Tech,Music,0.3459753605930695
+226578,McLennan Community College,angular,2,Political Science,Theatre Arts,0.3404083535673886
+226578,McLennan Community College,angular,3,Business,Public Safety,0.32011455461646504
+227216,University of North Texas,euclidean,1,Criminal Justice,Public Safety,12.935904906764963
+227216,University of North Texas,euclidean,2,Architecture,Criminal Justice,10.903280871739645
+227216,University of North Texas,euclidean,3,Business,Dance,9.319604840306551
+227216,University of North Texas,angular,1,Basic Skills,German,0.33723522926373
+227216,University of North Texas,angular,2,Architecture,Public Safety,0.3322937073452888
+227216,University of North Texas,angular,3,Business,Dance,0.3270196715536217
+227368,University of Texas Rio Grande Valley,euclidean,1,Dance,French,10.796153453481953
+227368,University of Texas Rio Grande Valley,euclidean,2,English Literature,Music,7.98785240207846
+227368,University of Texas Rio Grande Valley,euclidean,3,Accounting,Marketing,5.977049731629906
+227368,University of Texas Rio Grande Valley,angular,1,Film and Photography,Fine Arts,0.35336868723816955
+227368,University of Texas Rio Grande Valley,angular,2,Biology,Music,0.352162407607222
+227368,University of Texas Rio Grande Valley,angular,3,Dance,French,0.2887114670299606
+227881,Sam Houston State University,euclidean,1,Nursing,Public Safety,10.191239857164577
+227881,Sam Houston State University,euclidean,2,Architecture,Media / Communications,10.123794523200786
+227881,Sam Houston State University,euclidean,3,Dance,Fitness and Leisure,9.404615518939531
+227881,Sam Houston State University,angular,1,Dance,Fitness and Leisure,0.37274191071865415
+227881,Sam Houston State University,angular,2,Architecture,Public Safety,0.3190962952137056
+227881,Sam Houston State University,angular,3,Nursing,Public Safety,0.2932602937106068
+228158,South Plains College,euclidean,1,Business,Mechanic / Repair Tech,13.203015468479759
+228158,South Plains College,euclidean,2,Education,Health Technician,7.739201256404305
+228158,South Plains College,euclidean,3,Business,Chemistry,7.1854235103458395
+228158,South Plains College,angular,1,Physics,Psychology,0.3649037100333446
+228158,South Plains College,angular,2,Fine Arts,Media / Communications,0.35012945293937453
+228158,South Plains College,angular,3,Accounting,Media / Communications,0.34040586108858295
+228431,Stephen F. Austin State University,euclidean,1,Business,Dance,9.661099730645914
+228431,Stephen F. Austin State University,euclidean,2,Architecture,Geography,7.872091286133696
+228431,Stephen F. Austin State University,euclidean,3,Culinary Arts,Marketing,6.647914880245945
+228431,Stephen F. Austin State University,angular,1,Architecture,Geography,0.3790142713631559
+228431,Stephen F. Austin State University,angular,2,Culinary Arts,Dance,0.3530243663848987
+228431,Stephen F. Austin State University,angular,3,German,Theatre Arts,0.28945332562580084
+228459,Texas State University–San Marcos,euclidean,1,Architecture,Fine Arts,11.219728753333396
+228459,Texas State University–San Marcos,euclidean,2,Business,Dance,9.773628938119284
+228459,Texas State University–San Marcos,euclidean,3,Accounting,Marketing,5.425398807880867
+228459,Texas State University–San Marcos,angular,1,Architecture,Earth Sciences,0.4181990567912679
+228459,Texas State University–San Marcos,angular,2,Military Science,Theatre Arts,0.3351949480505502
+228459,Texas State University–San Marcos,angular,3,Fitness and Leisure,Medicine,0.3332632128342358
+228723,Texas A&M University,euclidean,1,Dance,Fitness and Leisure,9.639853022067017
+228723,Texas A&M University,euclidean,2,Chinese,Marketing,8.779697548267999
+228723,Texas A&M University,euclidean,3,Architecture,Medicine,8.22004591227114
+228723,Texas A&M University,angular,1,Architecture,Computer Science,0.4762146888999724
+228723,Texas A&M University,angular,2,Chinese,Marketing,0.4183112596180364
+228723,Texas A&M University,angular,3,Education,Marketing,0.3722035043634142
+228769,University of Texas at Arlington,euclidean,1,Dance,German,7.994298084273561
+228769,University of Texas at Arlington,euclidean,2,Basic Skills,Nursing,6.340913208527802
+228769,University of Texas at Arlington,euclidean,3,Architecture,Fine Arts,5.3615484672317955
+228769,University of Texas at Arlington,angular,1,Architecture,Social Work,0.3085448310112625
+228769,University of Texas at Arlington,angular,2,Dance,German,0.30581848907095965
+228769,University of Texas at Arlington,angular,3,Fine Arts,Media / Communications,0.28383394326674544
+228778,University of Texas at Austin,euclidean,1,Dance,Military Science,9.062553270397295
+228778,University of Texas at Austin,euclidean,2,Nursing,Social Work,7.558125628116101
+228778,University of Texas at Austin,euclidean,3,Japanese,Nursing,4.900510016064925
+228778,University of Texas at Austin,angular,1,Dance,Military Science,0.36259736638999895
+228778,University of Texas at Austin,angular,2,Business,Law,0.3122296999406322
+228778,University of Texas at Austin,angular,3,Education,Military Science,0.2955865785750514
+228787,University of Texas at Dallas,euclidean,1,Dance,Theatre Arts,12.024877159732153
+228787,University of Texas at Dallas,euclidean,2,Education,Marketing,8.454919564613403
+228787,University of Texas at Dallas,euclidean,3,Earth Sciences,Music,6.252751338239363
+228787,University of Texas at Dallas,angular,1,Education,Marketing,0.35722189493597656
+228787,University of Texas at Dallas,angular,2,Accounting,Education,0.3198768067012031
+228787,University of Texas at Dallas,angular,3,Law,Media / Communications,0.28697442081526636
+228796,University of Texas at El Paso,euclidean,1,Fine Arts,Geography,10.096785776755254
+228796,University of Texas at El Paso,euclidean,2,Dance,Nutrition,9.467821738604506
+228796,University of Texas at El Paso,euclidean,3,History,Music,7.36547838975221
+228796,University of Texas at El Paso,angular,1,Fine Arts,Marketing,0.37428022251531
+228796,University of Texas at El Paso,angular,2,Education,Fitness and Leisure,0.3625133891775603
+228796,University of Texas at El Paso,angular,3,Geography,Marketing,0.35913911703125445
+229027,University of Texas at San Antonio,euclidean,1,Biology,Dance,10.872550949502745
+229027,University of Texas at San Antonio,euclidean,2,Architecture,Earth Sciences,10.035681090991972
+229027,University of Texas at San Antonio,euclidean,3,Accounting,Marketing,7.180765476372914
+229027,University of Texas at San Antonio,angular,1,Architecture,Earth Sciences,0.4254392206476671
+229027,University of Texas at San Antonio,angular,2,Biology,Dance,0.33083266356887636
+229027,University of Texas at San Antonio,angular,3,Fine Arts,Media / Communications,0.3307173375216172
+229115,Texas Tech University,euclidean,1,Architecture,Earth Sciences,8.863030565367726
+229115,Texas Tech University,euclidean,2,Business,Dance,8.468073943437505
+229115,Texas Tech University,euclidean,3,Basic Computer Skills,Marketing,7.004530538911722
+229115,Texas Tech University,angular,1,Business,Dance,0.38045963394042115
+229115,Texas Tech University,angular,2,Culinary Arts,Marketing,0.37759542980847166
+229115,Texas Tech University,angular,3,Chemistry,Earth Sciences,0.37349602984297503
+229355,Tyler Junior College,euclidean,1,Dance,Public Safety,10.750896790360006
+229355,Tyler Junior College,euclidean,2,Chemistry,Public Safety,9.560342110627934
+229355,Tyler Junior College,euclidean,3,Marketing,Theatre Arts,8.776561712496827
+229355,Tyler Junior College,angular,1,Criminal Justice,History,0.32696199787832697
+229355,Tyler Junior College,angular,2,Architecture,Marketing,0.2880621996345694
+229355,Tyler Junior College,angular,3,Dance,Mechanic / Repair Tech,0.284250137048397
+240505,Casper College,euclidean,1,Criminal Justice,Mechanic / Repair Tech,8.988094289241566
+240505,Casper College,euclidean,2,Dance,Fitness and Leisure,8.26323008132038
+240505,Casper College,euclidean,3,Health Technician,Nursing,7.488929159315004
+240505,Casper College,angular,1,Marketing,Sign Language,0.33283691474501753
+240505,Casper College,angular,2,Dance,Fitness and Leisure,0.3253112044302974
+240505,Casper College,angular,3,German,Health Technician,0.2766399075083174
+247834,Collin College,euclidean,1,Culinary Arts,Dance,12.530229162435152
+247834,Collin College,euclidean,2,Chemistry,Health Technician,9.635423283540486
+247834,Collin College,euclidean,3,Health Technician,Public Safety,9.379489316899226
+247834,Collin College,angular,1,Education,Marketing,0.40582555764147443
+247834,Collin College,angular,2,Marketing,Media / Communications,0.3309148774717105
+247834,Collin College,angular,3,Accounting,Marketing,0.3168873792760997
+399212,Santiago Canyon College,euclidean,1,Marketing,Theatre Arts,10.962857274473327
+399212,Santiago Canyon College,euclidean,2,Biology,Medicine,10.81628291457963
+399212,Santiago Canyon College,euclidean,3,Biology,Physics,8.260898949727391
+399212,Santiago Canyon College,angular,1,Dance,Music,0.37558063016787485
+399212,Santiago Canyon College,angular,2,Education,Marketing,0.3698139049192449
+399212,Santiago Canyon College,angular,3,Fine Arts,French,0.36271458803735573
+409315,South Texas College,euclidean,1,Architecture,Public Safety,12.66865587911111
+409315,South Texas College,euclidean,2,Architecture,Culinary Arts,9.595534408421667
+409315,South Texas College,euclidean,3,Agriculture,Engineering,8.435976674631164
+409315,South Texas College,angular,1,Agriculture,Public Safety,0.31763842720171626
+409315,South Texas College,angular,2,Agriculture,Nursing,0.30165993726831203
+409315,South Texas College,angular,3,Computer Science,Spanish,0.2934406860534896

@@ -1,0 +1,4 @@
+eps,n_nodes,n_edges,n_components,n_nodes_scored,n_bridge_nodes,n_huge_nodes,top_bridge_fields,spearman_rho,p_value,n_for_spearman,bridge_median_career_pct,nonbridge_median_career_pct,mannwhitney_p,top10pct_overlap,top10pct_k,top10pct_expected
+1.1,357,404,120,120,21,16,English Literature:209; Business:203; Psychology:150; Mathematics:143; Computer Science:125,0.04440361839067162,0.6301159821453257,120,52.38095238095239,54.48179271708683,0.6189849695547341,0,12,1.2000000000000002
+1.2,350,421,116,118,18,18,English Literature:413; Mathematics:413; Business:336; Biology:259; Psychology:245,0.02786201394814949,0.7645622136020714,118,44.285714285714285,47.85714285714286,0.8078047239000599,0,12,1.2000000000000002
+1.3,342,446,97,160,23,18,Mathematics:480; English Literature:454; Business:378; Biology:279; Computer Science:277,0.00855267619496792,0.9145212604479935,160,47.66081871345029,45.02923976608187,0.5052133398602783,1,16,1.6

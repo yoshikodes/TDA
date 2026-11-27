@@ -1,0 +1,54 @@
+Academic flexibility vs career flexibility: curriculum-level Mapper, eps = 1.2, Course-Skill Atlas x O*NET
+====================================================================================================
+Curriculum rows (university + major + year) after filtering: 19354  |  years 2013-2017
+Mapper: PCA-2 lens, n_cubes=20, perc_overlap=0.35, DBSCAN(eps=1.2, min_samples=5)
+Mapper nodes: 350  |  edges: 421  |  components: 116
+Nodes scored for bridge-ness (components with >= 5 nodes): 118 of 350; all 350 nodes are in the node table with career values
+Bridge nodes: 18  |  non-bridge scored nodes: 100  |  huge nodes (size > 95th pct): 18
+Top bridge fields (curricula inside bridge nodes): English Literature:413; Mathematics:413; Business:336; Biology:259; Psychology:245
+O*NET occupations: 910
+
+1. Main correlation (within-component bridge_percentile vs career_flexibility_percentile_mean_1_to_20)
+   Spearman rho = 0.0279,  p = 0.765,  n = 118 nodes
+   Meaning: rho measures whether nodes ranking higher on bridge-likeness also rank higher on career flexibility
+   (+1 identical rankings, 0 no monotone relation, -1 reversed). p is the probability of a rank correlation at
+   least this strong if the two were unrelated. This is an association measure; it does not test causation.
+
+2. Bridge nodes vs non-bridge nodes (career_flexibility_percentile_mean_1_to_20, 0-100)
+   bridge nodes:      median = 44.3,  mean = 46.5  (n = 18)
+   non-bridge nodes:  median = 47.9,  mean = 47.9  (n = 100)
+   Mann-Whitney U (two-sided) p = 0.808
+   WEAK COMPARISON: only 18 bridge nodes (< 30); group medians and the U test rest on a small sample and should not carry weight.
+
+3. Top 10% overlap
+   top-10% bridge-like scored nodes: 12;  also top-10% career-flexible: 0;  expected if independent: 1.2
+
+4. Spearman rho by career-radius percentage (see spearman_by_career_radius_percent CSV for this eps)
+     0.5%  rho = +0.0590  p = 0.526
+       1%  rho = +0.0152  p = 0.87
+     1.5%  rho = +0.0107  p = 0.908
+       2%  rho = +0.0253  p = 0.785
+     2.5%  rho = +0.0152  p = 0.87
+       3%  rho = +0.0109  p = 0.907
+       4%  rho = +0.0245  p = 0.793
+       5%  rho = +0.0208  p = 0.823
+     7.5%  rho = +0.0255  p = 0.784
+      10%  rho = +0.0349  p = 0.708
+    12.5%  rho = +0.0312  p = 0.737
+      15%  rho = +0.0305  p = 0.743
+    17.5%  rho = +0.0266  p = 0.775
+      20%  rho = +0.0223  p = 0.811
+      25%  rho = +0.0056  p = 0.952
+      30%  rho = -0.0120  p = 0.898
+      40%  rho = -0.0556  p = 0.55
+      50%  rho = -0.0953  p = 0.305
+
+5. Stability across Mapper eps values (see tables/mapper_eps_sensitivity_summary.csv)
+   eps = 1.1: 357 nodes, 21 bridge nodes, rho = +0.0444, p = 0.63
+   eps = 1.2: 350 nodes, 18 bridge nodes, rho = +0.0279, p = 0.765
+   eps = 1.3: 342 nodes, 23 bridge nodes, rho = +0.0086, p = 0.915
+   STABLE ACROSS EPS: rho stays between +0.009 and +0.044 and is not significant (p >= 0.05) at every eps tested (1.1, 1.2, 1.3).
+
+Scope note: these numbers describe similarity between curriculum ability profiles and O*NET occupation
+ability-importance profiles and their association with Mapper graph position. They do not show that bridge
+regions cause career flexibility, nor that students obtain particular jobs.

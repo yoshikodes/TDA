@@ -1,0 +1,70 @@
+institution_name,UnitID,sector,vocational_share,n_majors,graduates_per_year
+"University of Alabama, Tuscaloosa",100751,Public 4-yr,0.3958333333333333,48,6325.2
+Cabrillo College,110334,Public 2-yr,0.4666666666666667,30,
+De Anza College,113333,Public 2-yr,0.35135135135135137,37,
+Foothill College,114716,Public 4-yr,0.42105263157894735,38,0.0
+Fresno City College,114789,Public 2-yr,0.39622641509433965,53,
+Fullerton College,114859,Public 2-yr,0.36585365853658536,41,
+Hartnell College,115393,Public 2-yr,0.4594594594594595,37,
+Imperial Valley College,115861,Public 2-yr,0.375,32,
+Merced College,118718,Public 2-yr,0.45714285714285713,35,
+Modesto Junior College,118976,Public 4-yr,0.4473684210526316,38,
+Monterey Peninsula College,119067,Public 2-yr,0.40476190476190477,42,
+Moorpark College,119137,Public 2-yr,0.4,35,
+Mt. San Jacinto College,119216,Public 2-yr,0.43243243243243246,37,
+Santa Ana College,121619,Public 4-yr,0.4146341463414634,41,0.0
+College of the Redwoods,121707,Public 2-yr,0.41935483870967744,31,
+San Diego Community College District,122320,unknown,0.45098039215686275,51,
+San Diego State University,122409,Public 4-yr,0.2894736842105263,38,6841.0
+San Mateo County Community College District,122782,unknown,0.5142857142857142,35,
+Santa Barbara City College,122889,Public 2-yr,0.45454545454545453,44,
+Santa Rosa Junior College,123013,Public 2-yr,0.45652173913043476,46,
+Sierra College,123341,Public 2-yr,0.3333333333333333,36,
+College of the Siskiyous,123484,Public 2-yr,0.4,30,
+San Bernardino Valley College,123527,Public 2-yr,0.35294117647058826,34,
+University of Southern California,123961,Private 4-yr,0.3548387096774194,31,5229.0
+Ventura County Community College District,125028,Public 2-yr,0.375,32,
+West Los Angeles College,125471,Public 4-yr,0.4375,32,
+Florida International University,133951,Public 4-yr,0.36666666666666664,30,9201.2
+University of Florida,134130,Public 4-yr,0.42857142857142855,42,8595.4
+Nova Southeastern University,136215,Private 4-yr,0.42424242424242425,33,1385.8
+North Idaho College,142443,Public 2-yr,0.425531914893617,47,
+Western Kentucky University,157951,Public 4-yr,0.36538461538461536,52,2928.0
+University of Maryland University College,163204,Public 4-yr,0.3111111111111111,45,5027.4
+Lansing Community College,170657,Public 2-yr,0.41304347826086957,46,
+Rochester Community and Technical College,174738,Public 2-yr,0.5333333333333333,30,
+Columbia College,177065,Private 4-yr,0.2903225806451613,31,2847.8
+Park University,178721,Private 4-yr,0.4411764705882353,34,2360.4
+Excelsior College,196680,Private 4-yr,0.3888888888888889,36,2785.0
+Rowan-Cabarrus Community College,199494,Public 2-yr,0.42857142857142855,42,
+Southwestern Community College,199731,Public 2-yr,0.4666666666666667,30,
+Clark State Community College,201973,Public 4-yr,0.4594594594594595,37,
+Alvin Community College,222567,Public 2-yr,0.47058823529411764,34,
+Amarillo College,222576,Public 2-yr,0.40425531914893614,47,
+Angelo State University,222831,Public 4-yr,0.3888888888888889,36,992.4
+Blinn College,223427,Public 2-yr,0.40476190476190477,42,
+Dallas County Community College District,224253,unknown,0.4090909090909091,44,
+Texas A&M University–Commerce,224554,Public 4-yr,0.4,30,1593.0
+El Paso Community College,224642,Public 2-yr,0.5806451612903226,31,
+Houston Community College System,225423,Public 2-yr,0.43902439024390244,41,
+Howard College,225520,Public 2-yr,0.4838709677419355,31,
+Texas A&M International University,226152,Public 4-yr,0.3333333333333333,30,980.4
+McLennan Community College,226578,Public 2-yr,0.46153846153846156,39,
+University of North Texas,227216,Public 4-yr,0.39473684210526316,38,6582.8
+University of Texas Rio Grande Valley,227368,Public 4-yr,0.35135135135135137,37,3391.4
+Sam Houston State University,227881,Public 4-yr,0.3953488372093023,43,3522.2
+South Plains College,228158,Public 2-yr,0.4375,32,
+Stephen F. Austin State University,228431,Public 4-yr,0.38095238095238093,42,2131.2
+Texas State University–San Marcos,228459,Public 4-yr,0.3953488372093023,43,6419.2
+Texas A&M University,228723,Public 4-yr,0.2619047619047619,42,10563.6
+University of Texas at Arlington,228769,Public 4-yr,0.28205128205128205,39,7108.2
+University of Texas at Austin,228778,Public 4-yr,0.37142857142857144,35,9665.0
+University of Texas at Dallas,228787,Public 4-yr,0.3125,32,3040.6
+University of Texas at El Paso,228796,Public 4-yr,0.35135135135135137,37,3401.8
+University of Texas at San Antonio,229027,Public 4-yr,0.358974358974359,39,4764.4
+Texas Tech University,229115,Public 4-yr,0.30434782608695654,46,5492.8
+Tyler Junior College,229355,Public 4-yr,0.46153846153846156,39,0.0
+Casper College,240505,Public 2-yr,0.41025641025641024,39,
+Collin College,247834,Public 4-yr,0.4444444444444444,36,
+Santiago Canyon College,399212,Public 2-yr,0.3142857142857143,35,
+South Texas College,409315,Public 4-yr,0.45,40,199.6
