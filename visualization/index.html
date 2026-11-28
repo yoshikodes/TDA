@@ -1,0 +1,765 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Curriculum Skill-Space</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Public+Sans:wght@300;400;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+  /* Layout: a short reading column, interrupted twice by a full-width
+     instrument the reader can drag. Dark, committed to one visual world. */
+  :root {
+    color-scheme: dark;
+    --ground: #0b0e13;
+    --ground-alt: #090c10;
+    --panel: #141922;
+    --rule: #27303d;
+    --ink: #e8edf3;
+    --body: #b9c4d2;
+    --muted: #93a1b3;
+    --dim: #6f7f93;
+    --blue: #4ca8ff;
+    --amber: #ffb454;
+    --display: Archivo, Helvetica, Arial, sans-serif;
+    --text: "Public Sans", Helvetica, Arial, sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--text);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 1260px;
+    margin: 0 auto;
+    padding-left: max(20px, env(safe-area-inset-left, 0px));
+    padding-right: max(20px, env(safe-area-inset-right, 0px));
+  }
+  @media (min-width: 700px) {
+    .wrap { padding-left: max(40px, env(safe-area-inset-left, 0px)); padding-right: max(40px, env(safe-area-inset-right, 0px)); }
+  }
+
+  .band { border-bottom: 1px solid var(--rule); }
+  .band.alt { background: var(--ground-alt); }
+  .band > .wrap { padding-block: 64px; }
+
+  .topbar { border-bottom: 1px solid var(--rule); }
+  .topbar > .wrap {
+    padding-block: 16px;
+    display: flex; flex-wrap: wrap; gap: 16px;
+    align-items: center; justify-content: space-between;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; font-family: var(--mono); font-size: 13px; letter-spacing: 0.1em; }
+  .pip { width: 10px; height: 10px; border-radius: 50%; background: var(--blue); }
+
+  .hero { background-image: radial-gradient(900px 420px at 15% -10%, rgba(76,168,255,0.16), transparent 70%); }
+  .hero > .wrap { padding-block: 80px 64px; }
+
+  .eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: 0.14em; color: var(--blue); text-transform: uppercase; }
+
+  h1 {
+    margin: 26px 0 0;
+    max-width: 22ch;
+    font-family: var(--display); font-weight: 700;
+    font-size: clamp(34px, 5.4vw, 62px); line-height: 1.05; letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+  h2 {
+    margin: 16px 0 0;
+    max-width: 24ch;
+    font-family: var(--display); font-weight: 600;
+    font-size: clamp(26px, 3.8vw, 36px); line-height: 1.12; letter-spacing: -0.022em;
+    text-wrap: balance;
+  }
+
+  .lede { margin: 28px 0 0; max-width: 64ch; font-size: clamp(18px, 2.2vw, 21px); line-height: 1.6; color: var(--body); font-weight: 300; }
+  .byline { margin-top: 28px; font-family: var(--mono); font-size: 13px; color: var(--dim); }
+
+  .prose { margin-top: 22px; max-width: 66ch; display: flex; flex-direction: column; gap: 18px; }
+  .prose p { margin: 0; font-size: clamp(17px, 2vw, 19px); line-height: 1.7; color: var(--body); font-weight: 300; }
+  .prose p.key { color: var(--ink); }
+  .term { color: var(--ink); font-weight: 600; }
+  .stat-line { font-family: var(--mono); font-size: 13px; color: var(--dim); }
+  .stat-line.warn { color: var(--amber); }
+
+  .card { background: var(--panel); border: 1px solid var(--rule); border-radius: 16px; padding: 24px; }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (min-width: 900px) { .grid.four { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+  .tile .num { font-family: var(--display); font-size: 30px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .tile .cap { margin-top: 6px; font-size: 14px; color: var(--muted); }
+
+  .plot { position: relative; width: 100%; background: #0e1217; border: 1px solid var(--rule); border-radius: 18px; overflow: hidden; }
+  .plot canvas { display: block; width: 100%; height: 100%; }
+  .uniplot { aspect-ratio: 1 / 1; }
+
+  /* the diagram and its changing caption sit side by side, so both stay in view */
+  .instrument { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start; }
+  #stage { aspect-ratio: 1 / 1; flex: 1 1 380px; max-width: 520px; }
+  .controls { flex: 1 1 320px; min-width: 0; }
+
+  .knob { margin-top: 20px; }
+  .controls .knob { margin-top: 0; }
+  .knob label { display: block; font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; color: var(--dim); }
+  input[type="range"] {
+    margin-top: 10px; width: 100%; height: 34px; cursor: pointer;
+    accent-color: var(--blue); background: transparent;
+  }
+  .ticks { display: flex; flex-wrap: wrap; gap: 8px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.06em; color: #4a5768; }
+  .ticks .sp { flex: 1 1 auto; }
+  .ticks .on { color: #dcefff; }
+
+  .nodeinfo { margin-top: 16px; background: var(--panel); border: 1px solid var(--rule); border-radius: 14px; padding: 18px; }
+  .ni-hint { font-size: 15px; line-height: 1.6; color: var(--muted); font-weight: 300; }
+  .ni-num { font-family: var(--display); font-size: 26px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .ni-cap { font-size: 13px; color: var(--muted); }
+  .ni-label { margin-top: 14px; font-family: var(--mono); font-size: 10px; letter-spacing: 0.1em; color: var(--dim); }
+  .ni-row { margin-top: 7px; display: flex; justify-content: space-between; gap: 12px; font-size: 14px; color: #d7dee7; }
+  .ni-row span:last-child { font-family: var(--mono); font-size: 12px; color: var(--dim); }
+  .ni-picks { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .ni-picks button { background: #1c2430; border: 1px solid #2f3a49; border-radius: 999px; color: #d7dee7; font-family: var(--text); font-size: 12px; padding: 8px 12px; cursor: pointer; }
+  .ni-picks button:hover { border-color: var(--blue); }
+
+  .readout { margin-top: 22px; }
+  .readout .big { margin: 0; max-width: 46ch; font-family: var(--display); font-size: clamp(17px, 1.9vw, 20px); line-height: 1.5; font-weight: 500; letter-spacing: -0.01em; }
+  .readout .side { margin-top: 14px; font-family: var(--mono); font-size: 12px; line-height: 1.85; color: var(--dim); }
+
+  .duo { margin-top: 16px; max-width: 880px; display: flex; flex-wrap: wrap; gap: 20px; }
+  .duo > div { flex: 1 1 320px; min-width: 0; }
+  .duo-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; margin-bottom: 10px; }
+  .duo-head .name { font-family: var(--display); font-size: 17px; font-weight: 600; }
+  .duo-head .tag { font-family: var(--mono); font-size: 11px; color: var(--dim); }
+  .duo-foot { margin-top: 12px; display: flex; gap: 14px; align-items: baseline; }
+  .duo-foot .count { font-family: var(--display); font-size: 32px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .duo-foot .what { font-size: 14px; color: var(--muted); }
+
+  .legend { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 24px; }
+  .legend span { display: flex; align-items: center; gap: 8px; font-size: 15px; color: #d7dee7; }
+  .swatch { width: 14px; height: 14px; border-radius: 3px; }
+
+  .abrow { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+  .abrow .nm { flex: 0 0 190px; font-size: 15px; color: #d7dee7; }
+  .abrow .track { flex: 1 1 240px; min-width: 0; position: relative; height: 34px; }
+  .abrow .mid { position: absolute; left: 50%; top: 0; width: 1px; height: 100%; background: #37424f; }
+  .abrow .bar { position: absolute; height: 12px; border-radius: 3px; }
+  .abrow .vals { flex: 0 0 120px; text-align: right; font-family: var(--mono); font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+  footer > .wrap { padding-block: 44px 72px; display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; font-family: var(--mono); font-size: 12px; color: var(--dim); }
+
+  a { color: var(--blue); }
+  a:hover { color: #8cc6ff; }
+  :focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand"><span class="pip" aria-hidden="true"></span><span>Keith Li</span></div>
+    <span style="font-family: var(--mono); font-size: 12px; color: var(--dim)">A high-school research project</span>
+  </div>
+</header>
+
+<section class="hero band">
+  <div class="wrap">
+    <div class="eyebrow">19,354 curricula · 52 abilities · 910 occupations · 69 universities</div>
+    <h1>Mapping university curriculum skill-space with topological data analysis</h1>
+    <p class="lede">We represented 19,354 curricula from 799 U.S. institutions as profiles of 52 abilities and used topological data analysis to study how they relate to each other and to the requirements of 910 occupations. This page is a visual companion to the paper.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="eyebrow">1 — The question</div>
+    <h2>Why curricula</h2>
+    <div class="prose">
+      <p>I had just learned about topological data analysis, a set of methods for describing the shape of data, and wanted to see it work on something real.</p>
+      <p class="key">Nursing and criminal justice share almost no classes but may train many of the same abilities. If every program is described only by the abilities it develops, which programs turn out to be neighbors?</p>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <div class="eyebrow">2 — The data</div>
+    <h2>Each curriculum is a profile of 52 numbers</h2>
+    <div class="prose">
+      <p>The Course-Skill Atlas scores university syllabi against the 52 human abilities that O*NET uses to describe occupations. One record is one field of study at one university in one year. A curriculum is therefore a profile of 52 numbers rather than a name, and two curricula can be compared by how far apart their profiles sit.</p>
+      <p>We kept records from 2013 to 2017, removed those built from fewer than ten syllabi, and standardized each ability across the dataset. This left 19,354 profiles from 62 fields of study.</p>
+    </div>
+
+    <div class="card" style="margin-top: 28px">
+      <div style="font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; color: var(--dim)">TWO CURRICULUM PROFILES, SIX OF THE 52 ABILITIES</div>
+      <div class="legend">
+        <span><span class="swatch" style="background: #4ca8ff"></span>Nursing</span>
+        <span><span class="swatch" style="background: #ffb454"></span>Mechanic / Repair Tech</span>
+      </div>
+      <div id="abilities" style="margin-top: 20px; display: flex; flex-direction: column; gap: 10px"></div>
+      <p style="margin: 18px 0 0; font-size: 15px; line-height: 1.6; color: var(--muted); font-weight: 300">Bars run right where a curriculum emphasizes an ability more than the average curriculum, and left where it emphasizes it less. The two fields differ in direction on four of these six.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="eyebrow">3 — Mapper</div>
+    <h2>Turning the point cloud into a network</h2>
+    <div class="prose">
+      <p>Fifty-two numbers cannot be drawn, but distances between them can still be calculated. <span class="term">Mapper</span> describes the shape of such a point cloud without drawing it. It places every profile in a two-dimensional lens, covers the lens with overlapping rectangles, clusters the profiles inside each rectangle using their distances in all 52 dimensions, and draws one node per cluster. Nodes that share a curriculum are connected.</p>
+      <p class="key">The slider moves through those steps.</p>
+    </div>
+
+    <div class="instrument">
+      <div class="plot" id="stage">
+        <canvas id="stageCanvas" role="img" aria-label="Curriculum profiles in the two-dimensional lens space, shown being covered, clustered and collapsed into the Mapper network"></canvas>
+      </div>
+
+      <div class="controls">
+        <div class="knob">
+          <label for="knob">SLIDER: FROM CURRICULUM PROFILES TO THE MAPPER NETWORK</label>
+          <input id="knob" type="range" min="0" max="1000" step="1" value="0">
+          <div class="ticks">
+            <span id="tk0">LENS</span><span class="sp"></span>
+            <span id="tk1">COVER</span><span class="sp"></span>
+            <span id="tk2">CLUSTERS</span><span class="sp"></span>
+            <span id="tk3">NETWORK</span>
+          </div>
+        </div>
+
+        <div class="readout">
+          <p class="big" id="knobCaption" aria-live="polite"></p>
+          <div class="side" id="knobNote"></div>
+        </div>
+
+        <div class="nodeinfo" id="nodeInfo" hidden></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <div class="eyebrow">4 — Two measures on the network</div>
+    <h2>Academic flexibility and career flexibility</h2>
+    <div class="prose">
+      <p>A node is <span class="term">academically flexible</span> when it connects different regions of the network, measured by betweenness centrality, which counts how often a node lies on the shortest path between two others. It is <span class="term">career flexible</span> when its average ability profile sits close to many of the 910 occupational profiles.</p>
+      <p>Across the 118 nodes scored on both, the two showed no association. Nodes that link separate regions of the network were no closer to a wide range of occupations than other nodes, so the two measures should not stand in for each other.</p>
+      <div class="stat-line warn">Spearman's ρ = 0.03, p = 0.77, 118 nodes</div>
+      <div class="stat-line">ρ runs from 0, no relationship at all, to 1, a perfect one</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="eyebrow">5 — Persistent homology</div>
+    <h2>Comparing whole universities</h2>
+    <div class="prose">
+      <p>The second half of the analysis sets the network aside. Each university becomes its own point cloud, one point per field of study, using the 69 of the 799 institutions that offer enough distinct fields to compare. How far apart its fields are depends on the threshold at which two fields count as close, so rather than choose one, <span class="term">persistent homology</span> records what happens at all of them. <span class="term">Total persistence</span> sums how long each group of fields stays separate before merging, and ranged from 61 to 193.</p>
+      <p class="key">The slider shows the two universities at the ends of that range. Each field is drawn with a circle of radius half the threshold, so two fields connect exactly when their circles meet.</p>
+    </div>
+
+    <div class="knob" style="margin-top: 24px; max-width: 880px">
+      <label for="eps">SLIDER: THE THRESHOLD AT WHICH TWO FIELDS COUNT AS CLOSE</label>
+      <input id="eps" type="range" min="0" max="100" step="1" value="28">
+      <div style="margin-top: 2px; font-family: var(--mono); font-size: 12px; color: var(--muted)" id="epsLabel"></div>
+    </div>
+
+    <div class="duo">
+      <div>
+        <div class="duo-head"><span class="name" id="nameA"></span><span class="tag" id="tagA"></span></div>
+        <div class="plot uniplot"><canvas id="canvasA" role="img" aria-label="Fields of study at the first university, drawn as points with circles of the current threshold radius"></canvas></div>
+        <div class="duo-foot"><span class="count" id="countA" style="color: #4ca8ff"></span><span class="what">components remaining, of <span id="totalA"></span> fields</span></div>
+      </div>
+      <div>
+        <div class="duo-head"><span class="name" id="nameB"></span><span class="tag" id="tagB"></span></div>
+        <div class="plot uniplot"><canvas id="canvasB" role="img" aria-label="Fields of study at the second university, drawn as points with circles of the current threshold radius"></canvas></div>
+        <div class="duo-foot"><span class="count" id="countB" style="color: #ffb454"></span><span class="what">components remaining, of <span id="totalB"></span> fields</span></div>
+      </div>
+    </div>
+
+    <div class="prose" style="margin-top: 24px">
+      <p id="compare"></p>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <div class="eyebrow">6 — The result</div>
+    <h2>Vocational programs and the spread of fields</h2>
+    <div class="prose">
+      <p>Total persistence increased with the share of a university's fields that we labeled applied or vocational, with community colleges at the high end of the range and four-year universities at the low end. Universities with more vocational programs therefore had fields that sat further apart. The pattern weakens when the comparison ignores how strongly each ability is emphasized, which suggests that part of the difference is one of degree rather than one of kind.</p>
+      <div class="stat-line">Spearman's ρ = 0.52, p &lt; 0.001, 69 universities</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="eyebrow">7 — Conclusion</div>
+    <h2>What came out of it</h2>
+    <div class="prose">
+      <p>Curricula from unrelated fields group together by the abilities they develop, so a field name hides real overlap between programs.</p>
+      <p>How central a group sits in that network says nothing about how many occupations it resembles.</p>
+      <p>The more applied a university's mix of fields, the further apart those fields sit.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap" style="padding-block: 48px">
+    <div class="eyebrow" style="color: var(--amber)">Limitations</div>
+    <p style="margin: 18px 0 0; max-width: 72ch; font-size: 17px; line-height: 1.7; color: var(--muted); font-weight: 300">The ability scores were inferred from syllabi, so they describe course content rather than what students learn. The network depends on the settings we chose and covers the denser regions of the ability space, including 7,786 of the 19,354 profiles. Vocational fields were labeled by hand. Career flexibility measures similarity to occupational ability profiles and does not measure whether graduates qualify for those occupations.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Data: Course-Skill Atlas · O*NET 31.0</span>
+    <span>KeplerMapper · scikit-learn · Ripser</span>
+    <span>Keith Li, 2026</span>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  'use strict';
+  var PALETTE = ['#4ca8ff', '#56d9b0', '#ffb454', '#c58cff', '#ff8b80', '#7ee8ff', '#9fd356', '#ff9ecd'];
+  var NODES_ = (typeof NODES !== 'undefined') ? NODES : [];
+  var LINKS_ = (typeof LINKS !== 'undefined') ? LINKS : [];
+  var LENS_ = (typeof LENS !== 'undefined') ? LENS : [];
+  var UNIS_ = (typeof UNIS !== 'undefined') ? UNIS : [];
+  var FIELDS_ = (typeof FIELDS !== 'undefined') ? FIELDS : [];
+  var ABILITIES_ = (typeof ABILITIES !== 'undefined') ? ABILITIES : [];
+
+  function cl(v) { return v < 0 ? 0 : (v > 1 ? 1 : v); }
+  function seg(v, a, b) { return cl((v - a) / (b - a)); }
+  function ease(v) { return v * v * (3 - 2 * v); }
+  function hx(n) { var s = Math.max(0, Math.min(255, Math.round(n))).toString(16); return s.length < 2 ? '0' + s : s; }
+  function mix(a, b, f) {
+    var p = [parseInt(a.slice(1, 3), 16), parseInt(a.slice(3, 5), 16), parseInt(a.slice(5, 7), 16)];
+    var q = [parseInt(b.slice(1, 3), 16), parseInt(b.slice(3, 5), 16), parseInt(b.slice(5, 7), 16)];
+    return '#' + hx(p[0] + (q[0] - p[0]) * f) + hx(p[1] + (q[1] - p[1]) * f) + hx(p[2] + (q[2] - p[2]) * f);
+  }
+
+  function fit(canvas) {
+    var dpr = window.devicePixelRatio || 1;
+    var w = canvas.clientWidth, h = canvas.clientHeight;
+    if (!w || !h) return null;
+    if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)) {
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+    }
+    var ctx = canvas.getContext('2d');
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, w, h);
+    return { ctx: ctx, w: w, h: h };
+  }
+
+  /* ---------- two curriculum profiles ---------- */
+  function abilityChart() {
+    var host = document.getElementById('abilities');
+    if (!host) return;
+    var picks = ['Oral Comprehension', 'Written Expression', 'Memorization', 'Manual Dexterity', 'Static Strength', 'Mathematical Reasoning'];
+    var rowA = null, rowB = null;
+    for (var f = 0; f < FIELDS_.length; f++) {
+      if (FIELDS_[f][0] === 'Nursing') rowA = FIELDS_[f];
+      if (FIELDS_[f][0] === 'Mechanic / Repair Tech') rowB = FIELDS_[f];
+    }
+    function valueOf(row, name) {
+      var at = ABILITIES_.indexOf(name);
+      if (!row || at < 0) return 0;
+      var v = row[2][at];
+      return (typeof v === 'number') ? v : 0;
+    }
+    var scale = 2.6;
+    for (var i = 0; i < picks.length; i++) {
+      var va = valueOf(rowA, picks[i]), vb = valueOf(rowB, picks[i]);
+      var row = document.createElement('div');
+      row.className = 'abrow';
+
+      var nm = document.createElement('div');
+      nm.className = 'nm';
+      nm.textContent = picks[i];
+
+      var track = document.createElement('div');
+      track.className = 'track';
+      var mid = document.createElement('div');
+      mid.className = 'mid';
+      track.appendChild(mid);
+      [[va, '#4ca8ff', 4], [vb, '#ffb454', 19]].forEach(function (b) {
+        var w = Math.min(50, Math.abs(b[0]) / scale * 50);
+        var bar = document.createElement('div');
+        bar.className = 'bar';
+        bar.style.left = (b[0] >= 0 ? 50 : 50 - w) + '%';
+        bar.style.width = w + '%';
+        bar.style.top = b[2] + 'px';
+        bar.style.background = b[1];
+        track.appendChild(bar);
+      });
+
+      var vals = document.createElement('div');
+      vals.className = 'vals';
+      vals.textContent = (va >= 0 ? '+' : '') + va.toFixed(2) + '  ' + (vb >= 0 ? '+' : '') + vb.toFixed(2);
+
+      row.appendChild(nm); row.appendChild(track); row.appendChild(vals);
+      host.appendChild(row);
+    }
+  }
+
+  /* ---------- the Mapper slider ---------- */
+  var stageCanvas = document.getElementById('stageCanvas');
+  var knob = document.getElementById('knob');
+  var capEl = document.getElementById('knobCaption');
+  var noteEl = document.getElementById('knobNote');
+  var tickEls = [document.getElementById('tk0'), document.getElementById('tk1'), document.getElementById('tk2'), document.getElementById('tk3')];
+
+  var COPY = [
+    ['Each point is one curriculum, placed by its first two principal components. Points close together have similar ability profiles.',
+     '1,800 of the 19,354 curricula are drawn here, sampled at random so that individual points stay visible.'],
+    ['A grid of overlapping rectangles covers the lens space. A curriculum near a boundary falls inside more than one rectangle.',
+     'Drawn as a 4 by 4 grid so the overlap is visible. The analysis used a 20 by 20 grid with 35% overlap on each axis.'],
+    ['Within each rectangle, curricula are clustered by their distances in all 52 dimensions. The points fading to gray joined no cluster.',
+     'A curriculum inside two rectangles can join a cluster in each, which is what connects the resulting nodes.'],
+    ['Each cluster is collapsed to a single node, drawn in proportion to the number of curricula it contains.',
+     '7,786 of the 19,354 profiles joined at least one cluster. The rest do not appear in the network.'],
+    ['Nodes are connected wherever they share at least one curriculum. Larger nodes hold more curricula. The result is the Mapper network.',
+     '350 nodes and 421 edges in 116 connected components, with 70 nodes in the main component.']
+  ];
+
+  var maxNodeSize = 1;
+  for (var mi = 0; mi < NODES_.length; mi++) { if (NODES_[mi][2] > maxNodeSize) maxNodeSize = NODES_[mi][2]; }
+
+  function drawStage() {
+    var g = fit(stageCanvas);
+    if (!g) return;
+    var ctx = g.ctx, W = g.w, H = g.h;
+    var t = Number(knob.value) / 1000;
+
+    // draw inside a centered square so the layout keeps its proportions
+    var side = Math.min(W, H);
+    var ox = (W - side) / 2, oy = (H - side) / 2;
+    var SX = function (u) { return ox + u * side; };
+    var SY = function (v) { return oy + v * side; };
+
+    var winOp = seg(t, 0.22, 0.34) * (1 - seg(t, 0.52, 0.62));
+    var colIn = seg(t, 0.42, 0.60);
+    var move = ease(seg(t, 0.64, 0.92));
+    var snap = seg(t, 0.82, 1.0);
+
+    if (winOp > 0.01) {
+      ctx.save();
+      ctx.globalAlpha = winOp;
+      ctx.strokeStyle = 'rgba(76,168,255,0.5)';
+      ctx.fillStyle = 'rgba(76,168,255,0.05)';
+      ctx.lineWidth = 1;
+      var cell = 0.34 * 0.88 * side;
+      for (var bx = 0; bx < 4; bx++) {
+        for (var by = 0; by < 4; by++) {
+          var rx = SX(0.06 + bx * 0.22 * 0.88), ry = SY(0.06 + by * 0.22 * 0.88);
+          ctx.fillRect(rx, ry, cell, cell);
+          ctx.strokeRect(rx, ry, cell, cell);
+        }
+      }
+      ctx.restore();
+    }
+
+    if (snap > 0.01) {
+      ctx.save();
+      ctx.globalAlpha = snap;
+      ctx.strokeStyle = '#39485c';
+      ctx.lineWidth = 1.1;
+      ctx.beginPath();
+      for (var e = 0; e < LINKS_.length; e += 2) {
+        var a = NODES_[LINKS_[e]], b = NODES_[LINKS_[e + 1]];
+        if (!a || !b) continue;
+        ctx.moveTo(SX(a[0]), SY(a[1]));
+        ctx.lineTo(SX(b[0]), SY(b[1]));
+      }
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    for (var i = 0; i < LENS_.length; i++) {
+      var idx = LENS_[i][2];
+      var inNet = idx >= 0 && NODES_[idx];
+      var lx = SX(0.06 + LENS_[i][0] * 0.88), ly = SY(0.94 - LENS_[i][1] * 0.88);
+      var x = lx, y = ly;
+      if (inNet) {
+        x = lx + (SX(NODES_[idx][0]) - lx) * move;
+        y = ly + (SY(NODES_[idx][1]) - ly) * move;
+      }
+      var op = inNet ? (0.9 - 0.9 * snap) : (0.85 - 0.85 * Math.max(colIn * 0.45, move));
+      if (op <= 0.01) continue;
+      ctx.globalAlpha = op;
+      ctx.fillStyle = inNet ? mix('#3a4756', PALETTE[idx % PALETTE.length], colIn) : mix('#3a4756', '#222a35', colIn);
+      ctx.beginPath();
+      ctx.arc(x, y, inNet ? 2 + colIn * 0.5 : 2, 0, 6.2832);
+      ctx.fill();
+    }
+
+    if (snap > 0.01) {
+      ctx.globalAlpha = snap;
+      for (var n = 0; n < NODES_.length; n++) {
+        var r = (3.5 + 11 * Math.sqrt(NODES_[n][2] / maxNodeSize)) * (side / 1000);
+        ctx.fillStyle = PALETTE[n % PALETTE.length];
+        ctx.beginPath();
+        ctx.arc(SX(NODES_[n][0]), SY(NODES_[n][1]), Math.max(2.5, r), 0, 6.2832);
+        ctx.fill();
+        ctx.lineWidth = 1;
+        ctx.strokeStyle = '#0b0e13';
+        ctx.stroke();
+      }
+      if (selNode >= 0 && NODES_[selNode]) {
+        var sr = (3.5 + 11 * Math.sqrt(NODES_[selNode][2] / maxNodeSize)) * (side / 1000);
+        ctx.lineWidth = 2;
+        ctx.strokeStyle = '#ffffff';
+        ctx.beginPath();
+        ctx.arc(SX(NODES_[selNode][0]), SY(NODES_[selNode][1]), Math.max(4, sr) + 4, 0, 6.2832);
+        ctx.stroke();
+      }
+    }
+    ctx.globalAlpha = 1;
+    stageCanvas.style.cursor = snap > 0.5 ? 'pointer' : 'default';
+
+    var phase = t < 0.22 ? 0 : (t < 0.42 ? 1 : (t < 0.64 ? 2 : (t < 0.9 ? 3 : 4)));
+    capEl.textContent = COPY[phase][0];
+    noteEl.textContent = COPY[phase][1];
+    var active = t < 0.22 ? 0 : (t < 0.42 ? 1 : (t < 0.64 ? 2 : 3));
+    for (var k = 0; k < 4; k++) { tickEls[k].className = (k === active) ? 'on' : ''; }
+  }
+
+  /* ---------- clicking a node, once the network has formed ---------- */
+  var selNode = -1;
+
+  function stageGeom() {
+    var w = stageCanvas.clientWidth, h = stageCanvas.clientHeight;
+    var side = Math.min(w, h);
+    return { side: side, ox: (w - side) / 2, oy: (h - side) / 2 };
+  }
+
+  function fieldsOf(i) {
+    var out = [], parts = String(NODES_[i][4] || '').split(';');
+    for (var k = 0; k < parts.length; k++) {
+      var s = parts[k].trim();
+      if (!s) continue;
+      var c = s.lastIndexOf(':');
+      out.push([c > 0 ? s.slice(0, c) : s, c > 0 ? s.slice(c + 1) : '']);
+    }
+    return out;
+  }
+
+  var biggest = [];
+  (function () {
+    var order = [];
+    for (var i = 0; i < NODES_.length; i++) order.push(i);
+    order.sort(function (a, b) { return NODES_[b][2] - NODES_[a][2]; });
+    biggest = order.slice(0, 3);
+  })();
+
+  function pickNode(i) { selNode = i; drawStage(); renderNodeInfo(); }
+
+  function renderNodeInfo() {
+    var host = document.getElementById('nodeInfo');
+    if (!host) return;
+    if (Number(knob.value) / 1000 < 0.9) { host.hidden = true; host.textContent = ''; return; }
+    host.hidden = false;
+    host.textContent = '';
+
+    if (selNode >= 0 && NODES_[selNode]) {
+      var num = document.createElement('div');
+      num.className = 'ni-num';
+      num.textContent = String(NODES_[selNode][2]);
+      var cap = document.createElement('div');
+      cap.className = 'ni-cap';
+      cap.textContent = 'curricula in this node';
+      host.appendChild(num);
+      host.appendChild(cap);
+
+      var lab = document.createElement('div');
+      lab.className = 'ni-label';
+      lab.textContent = 'MOST COMMON FIELDS';
+      host.appendChild(lab);
+
+      var fs = fieldsOf(selNode);
+      for (var f = 0; f < fs.length; f++) {
+        var row = document.createElement('div');
+        row.className = 'ni-row';
+        var left = document.createElement('span');
+        left.textContent = fs[f][0];
+        var right = document.createElement('span');
+        right.textContent = fs[f][1];
+        row.appendChild(left);
+        row.appendChild(right);
+        host.appendChild(row);
+      }
+    } else {
+      var hint = document.createElement('div');
+      hint.className = 'ni-hint';
+      hint.textContent = 'Click any node to see which fields it holds.';
+      host.appendChild(hint);
+    }
+
+    var plab = document.createElement('div');
+    plab.className = 'ni-label';
+    plab.textContent = 'THE THREE LARGEST NODES';
+    host.appendChild(plab);
+
+    var picks = document.createElement('div');
+    picks.className = 'ni-picks';
+    for (var p = 0; p < biggest.length; p++) {
+      (function (idx) {
+        var top = fieldsOf(idx);
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = (top[0] ? top[0][0] : 'node') + ' · ' + NODES_[idx][2];
+        btn.addEventListener('click', function () { pickNode(idx); });
+        picks.appendChild(btn);
+      })(biggest[p]);
+    }
+    if (selNode >= 0) {
+      var clear = document.createElement('button');
+      clear.type = 'button';
+      clear.textContent = 'Clear';
+      clear.addEventListener('click', function () { pickNode(-1); });
+      picks.appendChild(clear);
+    }
+    host.appendChild(picks);
+  }
+
+  stageCanvas.addEventListener('click', function (ev) {
+    if (Number(knob.value) / 1000 < 0.9) return;
+    var box = stageCanvas.getBoundingClientRect();
+    var g = stageGeom();
+    var x = ev.clientX - box.left, y = ev.clientY - box.top;
+    var best = -1, bestD = 1e9;
+    for (var i = 0; i < NODES_.length; i++) {
+      var dx = (g.ox + NODES_[i][0] * g.side) - x, dy = (g.oy + NODES_[i][1] * g.side) - y;
+      var d = dx * dx + dy * dy;
+      if (d < bestD) { bestD = d; best = i; }
+    }
+    if (best >= 0 && bestD < 400) { pickNode(best); }
+    else if (selNode >= 0) { pickNode(-1); }
+  });
+
+  /* ---------- the filtration slider ---------- */
+  var eps = document.getElementById('eps');
+  var epsLabel = document.getElementById('epsLabel');
+  var uA = UNIS_[0], uB = UNIS_[1];
+
+  function ratioOf(u) {
+    var n = u.xy.length, sum = 0, cnt = 0;
+    for (var i = 0; i < n && cnt < 400; i++) {
+      for (var j = i + 1; j < n && cnt < 400; j++) {
+        var dx = u.xy[i][0] - u.xy[j][0], dy = u.xy[i][1] - u.xy[j][1];
+        var real = u.d[n * i - i * (i + 1) / 2 + (j - i - 1)];
+        if (real > 0) { sum += Math.sqrt(dx * dx + dy * dy) / real; cnt++; }
+      }
+    }
+    return cnt ? sum / cnt : 0.1;
+  }
+  var ratioA = uA ? ratioOf(uA) : 0.1;
+  var ratioB = uB ? ratioOf(uB) : 0.1;
+
+  function drawUni(canvasId, u, ratio, color, countId) {
+    var canvas = document.getElementById(canvasId);
+    var g = fit(canvas);
+    if (!g || !u) return;
+    var ctx = g.ctx, W = g.w, H = g.h;
+    var dmax = Math.max(uA ? uA.dmax : 1, uB ? uB.dmax : 1);
+    var e = Number(eps.value) / 100 * dmax;
+    var n = u.xy.length, pad = 0.08, span = 0.84;
+    var px = function (i) { return (pad + u.xy[i][0] * span) * W; };
+    var py = function (i) { return (pad + u.xy[i][1] * span) * H; };
+
+    var parent = []; for (var k = 0; k < n; k++) parent.push(k);
+    function find(x) { while (parent[x] !== x) { parent[x] = parent[parent[x]]; x = parent[x]; } return x; }
+
+    // every circle goes into ONE path and is filled once, so the shaded area is
+    // their union at a single flat tint however much they overlap
+    var radius = Math.max(0, e * ratio / 2) * span * Math.min(W, H);
+    if (radius > 0.5) {
+      ctx.save();
+      ctx.globalAlpha = 0.17;
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      for (var m = 0; m < n; m++) {
+        ctx.moveTo(px(m) + radius, py(m));
+        ctx.arc(px(m), py(m), radius, 0, 6.2832);
+      }
+      ctx.fill();
+      ctx.restore();
+    }
+
+    ctx.save();
+    ctx.globalAlpha = 0.55;
+    ctx.strokeStyle = color;
+    ctx.lineWidth = 1.3;
+    ctx.beginPath();
+    for (var i2 = 0; i2 < n; i2++) {
+      for (var j2 = i2 + 1; j2 < n; j2++) {
+        if (u.d[n * i2 - i2 * (i2 + 1) / 2 + (j2 - i2 - 1)] <= e) {
+          var a = find(i2), b = find(j2);
+          if (a !== b) parent[a] = b;
+          ctx.moveTo(px(i2), py(i2));
+          ctx.lineTo(px(j2), py(j2));
+        }
+      }
+    }
+    ctx.stroke();
+    ctx.restore();
+
+    ctx.fillStyle = color;
+    for (var p2 = 0; p2 < n; p2++) {
+      ctx.beginPath();
+      ctx.arc(px(p2), py(p2), 4.5, 0, 6.2832);
+      ctx.fill();
+    }
+
+    var seen = {}, groups = 0;
+    for (var g2 = 0; g2 < n; g2++) { var root = find(g2); if (!seen[root]) { seen[root] = 1; groups++; } }
+    document.getElementById(countId).textContent = String(groups);
+  }
+
+  function drawUnis() {
+    epsLabel.textContent = 'Threshold at ' + eps.value + '% of the largest distance in either university';
+    drawUni('canvasA', uA, ratioA, '#4ca8ff', 'countA');
+    drawUni('canvasB', uB, ratioB, '#ffb454', 'countB');
+  }
+
+  function fillUniText() {
+    if (!uA || !uB) return;
+    document.getElementById('nameA').textContent = uA.name;
+    document.getElementById('nameB').textContent = uB.name;
+    document.getElementById('tagA').textContent = uA.voc + '% applied or vocational';
+    document.getElementById('tagB').textContent = uB.voc + '% applied or vocational';
+    document.getElementById('totalA').textContent = String(uA.xy.length);
+    document.getElementById('totalB').textContent = String(uB.xy.length);
+    document.getElementById('compare').textContent =
+      uB.name + ' has a total persistence of ' + Math.round(uB.tp) + ', the highest of the 69 universities, and ' +
+      uA.name + ' has ' + Math.round(uA.tp) + ', the lowest.';
+  }
+
+  /* ---------- wiring ---------- */
+  var queued = false;
+  function schedule(fn) {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(function () { queued = false; fn(); });
+  }
+
+  abilityChart();
+  fillUniText();
+  drawStage();
+  renderNodeInfo();
+  drawUnis();
+
+  knob.addEventListener('input', function () { schedule(function () { drawStage(); renderNodeInfo(); }); });
+  eps.addEventListener('input', function () { schedule(drawUnis); });
+  window.addEventListener('resize', function () { schedule(function () { drawStage(); drawUnis(); }); });
+})();
+</script>
+
+</body></html>
